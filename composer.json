@@ -1,0 +1,11 @@
+{
+    "name": "sitoodle/sitoodle",
+    "description": "Sitoodle, an open-source CMS that people and AI clients manage through the same safe actions. In development.",
+    "type": "project",
+    "license": "MIT",
+    "keywords": ["sitoodle", "cms", "webrium", "mcp", "ai"],
+    "homepage": "https://sitoodle.com",
+    "require": {
+        "php": "^8.4"
+    }
+}

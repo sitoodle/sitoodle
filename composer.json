@@ -4,7 +4,6 @@
     "type": "project",
     "license": "MIT",
     "keywords": ["sitoodle", "cms", "webrium", "mcp", "ai"],
-    "homepage": "https://sitoodle.com",
     "require": {
         "php": "^8.4"
     }
